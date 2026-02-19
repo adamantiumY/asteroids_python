@@ -11,3 +11,4 @@ wheels/
 
 # Other modules
 game_state.jsonl
+game_events.jsonl
